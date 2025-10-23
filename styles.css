@@ -1,0 +1,70 @@
+:root {
+    color-scheme: light dark;
+    --bg-primary: #0b0b0c;
+    --bg-card: #16161a;
+    --border: #2a2a2a;
+    --text: #e6e6e6;
+    --text-muted: rgba(230, 230, 230, 0.7);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    min-height: 100svh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    font: 16px/1.5 system-ui, -apple-system, sans-serif;
+    background: var(--bg-primary);
+    color: var(--text);
+}
+
+main {
+    width: min(500px, 100%);
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 6px 24px rgba(0,0,0,.35);
+}
+
+h1 {
+    margin-bottom: 12px;
+    font-size: 22px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 2px 8px;
+    margin-left: 8px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 10px 16px;
+}
+
+.grid > :nth-child(odd) {
+    opacity: 0.7;
+}
+
+#ip {
+    font-family: ui-monospace, monospace;
+}
+
+@media (max-width: 520px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+    .grid > :nth-child(odd) {
+        margin-top: 8px;
+    }
+}
